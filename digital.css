@@ -1,0 +1,630 @@
+body{
+    font-family: "Sofia", sans-serif;
+    margin: 0;
+    background: url(https://s3.eu-west-1.amazonaws.com/cdn.creativezone.ae/assets/CZ_banking_FM.png);
+}
+a{
+  text-decoration: none;
+  color: aliceblue;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content:center;
+  padding: 30px;
+}
+
+.image-box, .image-container {
+  width: 250px;
+  height: 200px;
+  perspective: 1000px; needed for 3D effect 
+}
+
+.image-box .flip-card-inner,
+.image-container .flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.image-box:hover .flip-card-inner,
+.image-container:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.image-box .flip-card-front,
+.image-container .flip-card-front,
+.image-box .flip-card-back,
+.image-container .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.image-box .flip-card-front img,
+.image-container .flip-card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-box .flip-card-back,
+.image-container .flip-card-back {
+  background-color: #2c3e50;
+  color: #fff;
+  transform: rotateY(180deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  font-size: 12px;
+  text-align: center;
+}
+.logo img {
+  width: 15%;
+  height: auto;
+  border-radius: 65%; 
+  margin-left: 4%;
+  border:1px solid black;
+}
+
+nav a {
+  color: white;
+  background-color:rgb(31, 177, 177);
+  border: 1px solid white;
+  border-radius: 30px;
+   margin-right: 10px;
+  text-decoration: none;
+ margin: 0px 10px;
+  font-weight: bold;
+  padding:6px 10px;
+}
+nav a:hover {
+  color:black; 
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  position: relative;
+}
+#theme-toggle {
+  font-size: 22px;
+  cursor: pointer;
+  color: white;
+}
+
+.right-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+  color: white;
+  display: none;
+}
+@media (max-width: 768px) {
+  .menu-icon {
+     display: block;
+     }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color:whitesmoke;
+    padding: 10px;
+    border-radius: 10px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    gap: 10px;
+    z-index: 1000;
+  }
+  .nav-links.show {
+    display: flex;
+  }
+}
+@media (min-width: 769px) {
+  .nav-links {
+    display: flex;
+    gap: 65px;
+    align-items: center;
+  }
+  .menu-icon { 
+    display: none;
+   }
+}
+
+body.dark-mode {
+   background: #121212; 
+   color: #f5f5f5;
+   }
+body.dark-mode nav a {
+   background: #333; 
+   color: #fff;
+   }
+
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.used {
+  color: white;
+  padding: 40px;
+  margin: 50px auto;
+  width: 70%;
+  border-radius: 20px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+  font-size: 28px;
+  background:url(https://media.meer.com/attachments/a55e521aeb1a98488939fbe1cbc0ab81d1540472/store/fill/1090/613/9ee6676b682b5ca2d595915776feccf59b4d661a7c28821ebe6d6c21e288/Young-children-of-the-Mursi-tribe-Ethiopia.jpg);
+  background-size: contain;
+  text-align: left;
+}
+.regist{
+    background: url(https://www.luxcafeclub.com/cdn/shop/articles/rest-review-pic-2-mtc-april-12--727x1536_1100x.jpg?v=1712511865);
+    color:white;
+  padding-left: 160px;
+    background-size: cover;
+    margin-left: 13%;
+    margin-top: 10%;
+    margin-right: 13%;
+    margin-bottom: 30%;
+    border-radius:5%;
+    border:1px solid #ffffff;
+   display: none;
+}
+.regist form input,
+.regist form select {
+  width: 55%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 18px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+.top-login{
+  margin-top: 10px;
+  margin-left: 800px;
+  margin-right: -200px;
+}
+button{
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  border-radius: 20%;
+}
+.btn-1 input {
+  background-color: #007bff;
+  color: white;
+ 
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-1 input:hover {
+  background-color: #b30095;
+}
+.regist:hover{
+     transition: transform 0.3s ease;
+     transform: translateY(-10px);
+    cursor: pointer;
+     box-shadow: 0 0 20px white;
+}
+.phone-input {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 55%;
+}
+
+.phone-input span {
+  background-color: #eee;
+  padding: 6px 10px;
+  color: black;
+  border-radius: 5px 0 0 5px;
+  border: 1px solid #ccc;
+}
+
+.phone-input input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 0 5px 5px 0;
+}
+
+.sign{
+  margin-left: 25%;
+  margin-top: 5%;
+  margin-bottom: 5%;
+  margin-right: 35%;
+  text-align: center;
+  padding: 10%;
+  font-size: 22px;
+  border: 1px solid blueviolet;
+  border-radius: 15%;
+  color:white;
+  background:url(https://thumbs.dreamstime.com/b/ethiopian-people-street-africa-debre-libanos-ethiopia-april-market-behind-famous-monastery-156370897.jpg);
+  background-size: cover;
+}
+.sign form input{
+   width: 82%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 20px;
+  border: 1px solid black;
+  border-radius: 18px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+.btn-2 input{
+  border-radius: 15px;
+  background-color:#b30095;
+   cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn-2 input:hover{
+  background-color: antiquewhite;
+}
+.new{
+  color: rgb(43, 226, 217);
+  cursor: pointer;
+  transition: 0.3 ease;
+}
+.new:hover{
+  color: #ccc;
+   transform: translateY(-10px);
+}
+.pay {
+  margin: 50px auto;
+  padding: 20px;
+  max-width: 1000px;
+}
+
+.pay h2 {
+  font-size: 24px;
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+  
+}
+
+.pay-flex {
+  background: url(https://png.pngtree.com/background/20231017/original/pngtree-online-payment-cashback-credit-card-render-get-money-refunds-on-your-picture-image_5593051.jpg);
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.telebirr-text {
+  flex: 1;
+  min-width: 280px;
+  color: white;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.telebirr-image {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.telebirr-image img {
+  max-width: 220px;       
+  max-height: 150px;      
+  border: 4px solid white;
+  border-radius: 15px;
+  box-shadow: 0 0 15px yellow;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  object-fit: contain;    
+}
+
+
+
+.telebirr-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px orange;
+}
+
+.pay-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.pay-button:hover {
+  background-color: yellow;
+  transform: scale(1.05);
+}
+
+
+.contact{
+   background: url(https://as1.ftcdn.net/v2/jpg/02/53/91/26/1000_F_253912686_qJJaXiD7DebyBj6Gzb9SKRqTnhTr476k.jpg);
+  margin-top:10%;
+  margin-bottom: 10%;
+  margin-left: 65%;
+  margin-right: 5%;
+  padding: 30px;
+  border-radius: 15%;
+  border: 1px peru solid;
+  width: 25%;
+  font-size: 18px;
+  
+}
+.contact form input{
+ 
+  padding:10px;
+  margin-left: 30px;
+  width: 65%;
+  border-radius:10px;
+  background-color: cornflowerblue;
+  border: 1px solid black;
+  font-size: 16px;
+   
+}
+.contact:hover{
+   transition: transform 0.3s ease;
+     transform: translateY(-10px);
+    cursor: pointer;
+     box-shadow: 0 0 20px palevioletred;
+}
+
+::selection {
+  color: white;
+  background: #007bff; 
+}
+.footer {
+  background-color: #111;
+  color: #eee;
+  text-align: center;
+  padding: 20px 10px;
+  font-family: Arial, sans-serif;
+}
+
+.footer .footer-icons {
+  margin-bottom: 10px;
+}
+
+.footer .footer-icons a {
+  margin: 0 15px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.footer .footer-icons a:hover {
+  color: #00d4ff;
+}
+
+.footer i {
+  margin-right: 5px;
+}
+.container {
+  background: url(https://static.vecteezy.com/system/resources/previews/011/334/506/original/penalty-concept-stressful-businessman-looking-at-a-charge-and-expense-punishment-notice-free-vector.jpg);
+  background-size: cover;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+ font-size: 18px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.lang-select {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.lang-select label {
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.instructions p {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1rem;
+  background-color: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #0056b3;
+}
+
+.results p {
+  font-size: 1rem;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  /* Hide nav links initially */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    
+    position: absolute;
+    top: 55px;  /* adjust to nav height */
+    right: 20px;
+    width: 120px;
+    border-radius: 5%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    z-index: 1000;
+    padding: 20px;
+  }
+
+  /* Show menu icon */
+  .menu-icon {
+    display: block;
+  }}
+
+.save{
+  max-width: 600px;
+  background: white;
+  padding: 20px;
+   margin-top: 70px;
+   margin-left: 280px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px; rgba(0,0,0,0,1);
+}
+.lang-buttons {
+    margin-bottom: 15px;
+    text-align: center;
+    width: 30%;
+}
+.lang-buttons button {
+    margin: 5px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: #007bff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.lang-buttons button:hover {
+    background: #0056b3;
+}
+
+.About {
+  background: url(https://i1.wp.com/tewnet.com/multimedia/wp-content/uploads/ethiopian-cultural-dining-14272047618gkn4.jpg?fit=891%2C686&ssl=1.);
+  background-size: cover;
+  background-position: center;
+  margin: 5% auto;
+  padding: 20px;
+  border: 1px solid #2c3e50;
+  border-radius: 20px;
+  max-width: 900px;
+  color: white;
+  font-size: 22px;
+}
+.lang-content {
+    display: none;
+}
+.lang-content.active {
+    display: block;
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+section {
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  background: url(https://c8.alamy.com/comp/2CGPRE5/winner-golden-text-with-sparkles-and-falling-confetti-bright-congratulations-background-big-win-winners-team-confetti-glitter-explosion-2CGPRE5.jpg);
+  background-size: cover;
+  color: white;
+}
+
+input, select, button {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 50%;
+  box-sizing: border-box;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+width: 50%;
+}
+
+button:hover {
+  background: #441174;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+}
+
+.winner {
+  color: green;
+  font-weight: bold;
+}
+
+

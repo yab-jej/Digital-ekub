@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Ekub</title>
+    <link rel="stylesheet" href="digital.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+<nav>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="register.html">Register</a>
+    <a href="payment.html">Payment</a> 
+    <a href="distribution.html">Distribution</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="right-icons">
+    <i id="theme-toggle" class="bx bx-sun" onclick="toggleTheme(event)"></i>
+    <div class="menu-icon" onclick="toggleMenu()">
+      <i class="bx bx-menu"></i>
+    </div>
+  </div>
+</nav>
+  <div class="container">
+  <h1 id="title">Ekub Penalty Calculator</h1>
+
+  <div class="lang-select">
+    <label for="language" id="label-lang-select">Select Language:</label>
+    <select id="language">
+      <option value="en">English</option>
+      <option value="am">አማርኛ (Amharic)</option>
+      <option value="om">Afaan Oromo</option>
+    </select>
+  </div>
+
+  <p id="note1"><strong>Note:</strong> Payments allowed only between 25th and 30th of each Ethiopian month.</p>
+  <p id="note2">Penalty: 5% of monthly payment per day late after 30th.</p>
+
+  <form id="penalty-form">
+    <label for="payment-amount" id="label-payment-amount">Enter Monthly Payment (ETB):</label>
+    <input type="number" id="payment-amount" name="payment-amount" min="1" required />
+
+    <label for="due-month" id="label-due-month">Due Month:</label>
+    <select id="due-month" name="due-month" required></select>
+
+    <label for="payment-month" id="label-payment-month">Payment Month:</label>
+    <select id="payment-month" name="payment-month" required></select>
+
+    <label for="payment-day" id="label-payment-day">Payment Day (1-30):</label>
+    <input type="number" id="payment-day" name="payment-day" min="1" max="30" required />
+
+    <button type="submit" id="submit-btn">Calculate Penalty</button>
+  </form>
+
+  <div class="results" id="results" style="display:none;">
+    <p id="late-days"></p>
+    <p id="penalty-percent"></p>
+    <p id="penalty-amount"></p>
+    <p id="total-due"></p>
+    <p id="error-msg" style="color:red; font-weight:bold;"></p>
+  </div>
+</div>
+  <div class="pay">
+  <h2>Payment Methods</h2>
+
+  
+  <div class="pay-flex">
+    <div class="telebirr-text">
+      <p>
+        For users in Ethiopia, you can send your contributions securely through <strong>Telebirr</strong>. It’s easy, fast, and trusted for mobile money transfers within Ethiopia.
+      </p>
+      <p>
+        በኢትዮጵያ ውስጥ ያሉ አባላት መዋጮዎቻቸውን በ <strong>ተሌቢር</strong> በቀላሉና በደህና መከፈል ይችላሉ። በኢትዮጵያ ውስጥ የሞባይል ገንዘብ ዘዴዎች ውስጥ ታመነ የሚውል መንገድ ነው።
+      </p>
+      <a href="#" class="pay-button">Click Here</a>
+    </div>
+
+    <div class="telebirr-image">
+      <img src="images/telebirr_logo.png" alt="Telebirr Logo">
+    </div>
+  </div>
+  <div class="pay-flex">
+    <div class="telebirr-text">
+      <p>
+        Members can use <strong>Safaricom (M-PESA)</strong> to send their monthly contributions. It’s secure, fast, and works perfectly for users outside Ethiopia.
+      </p>
+      <p>
+        አባላት መዋጮዎቻቸውን በ <strong>Safaricom (M-PESA)</strong> በቀላሉና በደህና መላክ ይችላሉ። ከኢትዮጵያ ውጪ ለሚገኙ ተጠቃሚዎች እና አባላት ተስማሚ ነው።
+      </p>
+      <a href="#" class="pay-button">Click Here</a>
+    </div>
+
+    <div class="telebirr-image">
+      <img src="images/M-PESA-FOUNDATION.jpg" alt="Safaricom Logo">
+    </div>
+    <div class="pay-flex">
+  <div class="telebirr-text">
+    <p>
+      To support or make your payment, please use<strong> Commercial Bank of Ethiopia (CBE)</strong>. It's fast, safe, and reliable. After payment, kindly send your confirmation.
+    </p>
+    <p>
+      የእናንተን ክፍያ ለመፈፀም እና ለመደገፍ እባክዎ በ <strong>የኢትዮጵያ ንግድ ባንክ (CBE)</strong> ይጠቀሙ። በፍጥነት፣ በደህናነት እና በታማኝነት የሚሰራ ነው። ክፍያውን ካከናወኑ በኋላ እባኮትን ማረጋገጫ ያላኩ።
+    </p>
+    <a href="#" class="pay-button">Click Here</a>
+  </div>
+
+  <div class="telebirr-image">
+    <img src="images/cbe image.png" alt="CBE Logo">
+  </div>
+</div>
+  </div>
+</div>
+ <footer class="footer">
+  <div class="footer-icons">
+    <a href="mailto:yeabsrajejaw18@gmail.com" target="_blank">
+      <i class='bx bx-envelope'></i> Email
+    </a>
+    <a href="https://t.me/@Zakzaira" target="_blank">
+      <i class='bx bxl-telegram'></i> Telegram
+    </a>
+    <a href="https://instagram.com/yabi4586" target="_blank">
+      <i class='bx bxl-instagram'></i> Instagram
+    </a>
+  </div>
+  <p>&copy; 2025 Digital Ekub</p>
+</footer>
+<script src="payment.js"></script>
+<script src="menu.js"></script>
+</body>
+</html>

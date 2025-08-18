@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Ekub</title>
+    <link rel="stylesheet" href="digital.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+<nav>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="register.html">Register</a>
+    <a href="payment.html">Payment</a> 
+    <a href="distribution.html">Distribution</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="right-icons">
+    <i id="theme-toggle" class="bx bx-sun" onclick="toggleTheme(event)"></i>
+    <div class="menu-icon" onclick="toggleMenu()">
+      <i class="bx bx-menu"></i>
+    </div>
+  </div>
+</nav>
+<section class="winner-section">
+  <h2>Winner required</h2>
+  <div id="winnerInfo"></div>
+
+  <form id="guaranteeForm">
+    <label>Upload Guarantee Image (House, Car, Property, etc.)</label>
+    <input type="file" id="guaranteeFile" accept="image/*" required>
+    <label>Select Payment Method:</label>
+    <select id="paymentMethod">
+      <option value="telebirr">Telebirr</option>
+      <option value="mpesa">M-PESA</option>
+      <option value="cbe">CBE</option>
+    </select>
+    <input type="text" id="accountNumber" placeholder="Enter your account number" required>
+    <button type="submit" id="sendMoneyBtn">Send</button>
+  </form>
+</section>
+
+<section class="distribution-section">
+  <h2>Monthly Distribution</h2>
+  <div id="distributionTable"></div>
+</section>
+
+<script src="distrubtion.js"></script>
+<script src="menu.js"></script>
+</body>
+</html>

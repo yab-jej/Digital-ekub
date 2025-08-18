@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Ekub</title>
+    <link rel="stylesheet" href="digital.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+<nav>
+  <div class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="register.html">Register</a>
+    <a href="payment.html">Payment</a> 
+    <a href="saving.html">Distribution</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <div class="right-icons">
+    <i id="theme-toggle" class="bx bx-sun" onclick="toggleTheme(event)"></i>
+    <div class="menu-icon" onclick="toggleMenu()">
+      <i class="bx bx-menu"></i>
+    </div>
+  </div>
+</nav>
+<section class="About">
+  <h2 style="text-align:center;">About Digital Ekub</h2>
+
+  <!-- Language Buttons -->
+  <div class="lang-buttons">
+    <button onclick="showLang('en')">🌍 English</button>
+    <button onclick="showLang('am')">🇪🇹 አማርኛ</button>
+    <button onclick="showLang('or')">🌐 Afaan Oromoo</button>
+  </div>
+
+  <!-- English -->
+  <div id="en" class="lang-content active">
+    <ul>
+      <li>👨‍💼 <strong>Admin:</strong> Verifies members, monitors payments & applies penalties.</li>
+      <li>⚠️ <strong>Default:</strong> Late payments get 5% daily penalty; repeat = suspension.</li>
+      <li>👥 <strong>User Roles:</strong> Admin (manage), Member (pay & receive), Guest (view only).</li>
+      <li>🔒 <strong>Trust:</strong> Transparent records, secure login, fair tracking.</li>
+      <li>💡 <strong>Sustainability:</strong> Small service fees, premium features & bank partnerships.</li>
+    </ul>
+  </div>
+
+  <!-- Amharic -->
+  <div id="am" class="lang-content">
+    <ul>
+      <li>👨‍💼 <strong>አስተዳዳሪ፡</strong> አባላትን ያረጋግጣል፣ ክፍያዎችን ይከታተላል፣ ቅጣት ይተግበራል።</li>
+      <li>⚠️ <strong>መታዘዝ፡</strong> ዘግይቶ ካለፉ በቀን 5% ቅጣት፣ በተደጋጋሚ ደግሞ መሰረዝ ይኖራል።</li>
+      <li>👥 <strong>የተጠቃሚ ሚና፡</strong> አስተዳዳሪ (ያስተዳድራል)፣ አባላት (ይከፍላሉ፣ ይቀበላሉ)፣ እንግዶች (ማየት ብቻ)።</li>
+      <li>🔒 <strong>እምነት፡</strong> ግልጽ መዝገቦች፣ ደህንነታዊ መለያ፣ ፍትሕ ያለው ቅጣት።</li>
+      <li>💡 <strong>ትዕግሥት፡</strong> ትንሽ ክፍያ፣ ተጨማሪ አገልግሎቶች፣ ከባንክ ጋር ትብብር።</li>
+    </ul>
+  </div>
+
+  <!-- Afaan Oromoo -->
+  <div id="or" class="lang-content">
+    <ul>
+      <li>👨‍💼 <strong>Gorsaa:</strong> Miseensota mirkaneessa, kaffaltii hordofa, adabbii kennu.</li>
+      <li>⚠️ <strong>Hafuura Kaffaltii:</strong> Yeroo boodaa guyyaa 5% adabbii, irra deddeebi’ame = dhaabbata.</li>
+      <li>👥 <strong>Gahee Fayyadamtootaa:</strong> Gorsaa (bulcha), Miseensa (kafala & argata), Daawwataa (ilaala qofa).</li>
+      <li>🔒 <strong>Amanamummaa:</strong> Galmee iftooma qabu, seera eegu, hordoffii haqaa.</li>
+      <li>💡 <strong>Deeggarsa Itti Fufa:</strong> Kaffaltii xiqqoo, tajaajila dabalataa, waliigaltee baankii.</li>
+    </ul>
+  </div>
+</section>
+
+<script src="about.js"></script>
+<script src="menu.js"></script>
+ <footer class="footer">
+  <div class="footer-icons">
+    <a href="mailto:yeabsrajejaw18@gmail.com" target="_blank">
+      <i class='bx bx-envelope'></i> Email
+    </a>
+    <a href="https://t.me/@Zakzaira" target="_blank">
+      <i class='bx bxl-telegram'></i> Telegram
+    </a>
+    <a href="https://instagram.com/yabi4586" target="_blank">
+      <i class='bx bxl-instagram'></i> Instagram
+    </a>
+  </div>
+  <p>&copy; 2025 Digital Ekub</p>
+</footer>
+  </body>
+  </html>
